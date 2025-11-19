@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Thiệp 20/11</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="scene">
+  <!-- Nút mở thiệp (góc trên) -->
+  <button class="music-btn" id="openCardBtn" title="Mở thiệp">
+    ♫
+  </button>
+
+  <!-- Chữ tiêu đề trên nền trời -->
+  <header class="title">
+    <p>Chúc mừng ngày</p>
+    <p>Nhà giáo Việt Nam</p>
+    <p class="date">20 tháng 11</p>
+  </header>
+
+  <!-- Mặt đất -->
+  <div class="ground"></div>
+
+  <!-- Bó hoa -->
+  <div class="bouquet" id="bouquet" title="Nhấn vào bó hoa để mở thiệp 💌">
+    <!-- 3 bông hoa -->
+    <div class="flower flower-1">
+      <div class="stem"></div>
+      <div class="bud"></div>
+    </div>
+    <div class="flower flower-2">
+      <div class="stem"></div>
+      <div class="bud"></div>
+    </div>
+    <div class="flower flower-3">
+      <div class="stem"></div>
+      <div class="bud"></div>
+    </div>
+
+    <!-- Giấy gói và nơ -->
+    <div class="wrapper-paper">
+      <div class="paper-shape"></div>
+      <div class="bow">
+        <div class="bow-left"></div>
+        <div class="bow-right"></div>
+        <div class="bow-center"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ong bay -->
+  <div class="bee bee-1"></div>
+  <div class="bee bee-2"></div>
+  <div class="bee bee-3"></div>
+
+  <!-- Overlay thiệp -->
+  <div class="card-overlay" id="cardOverlay">
+    <div class="card">
+      <button class="card-close" id="closeCardBtn" aria-label="Đóng thiệp">×</button>
+
+      <div class="card-photo">
+        <!-- Đổi src thành ảnh thầy/cô của bạn nếu muốn -->
+        <img src="https://via.placeholder.com/320x260.png?text=Anh+Thay+Co"
+             alt="Ảnh thầy/cô">
+      </div>
+
+      <h2>Chúc Mừng Ngày Nhà Giáo Việt Nam ❤️</h2>
+
+      <p id="cardText"
+         class="card-message"
+         data-fulltext="Kính gửi Thầy/Cô,
+nhân ngày Nhà giáo Việt Nam 20/11, em xin gửi đến Thầy/Cô những lời chúc tốt đẹp nhất.
+
+Cảm ơn Thầy/Cô vì đã luôn tận tâm, kiên nhẫn và truyền cảm hứng cho chúng em mỗi ngày.
+
+Chúc Thầy/Cô thật nhiều sức khỏe, niềm vui và luôn hạnh phúc trên hành trình gieo những mùa tri thức.">
+      </p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
